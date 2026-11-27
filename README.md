@@ -26,3 +26,5 @@ kubectl run curl-test --rm -i --restart=Never --image=curlimages/curl -- sh -c '
 ## Observations
 
 Both application and PostgreSQL Pods reached `Running` state. The PVC was `Bound`, and both `/health` and `/tasks` endpoints returned HTTP 200.
+
+Repo link:https://github.com/emresurgun/CENG413-HW3-Submission
