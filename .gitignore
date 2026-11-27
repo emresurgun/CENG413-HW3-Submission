@@ -1,0 +1,11 @@
+.env
+target/
+.idea/
+*.iml
+.DS_Store
+# Local and generated files
+.env
+.idea/
+target/
+.DS_Store
+*.log
